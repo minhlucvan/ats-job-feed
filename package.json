@@ -1,0 +1,16 @@
+{
+  "name": "ats-job-feed",
+  "version": "0.1.0",
+  "description": "Job feed from company career pages on Greenhouse, Lever, Ashby and Workday, with a new/updated/closed change feed.",
+  "type": "module",
+  "main": "src/main.js",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "apify": "^3.4.0"
+  },
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,23 @@
+{
+  "actorSpecification": 1,
+  "name": "ashby-jobs-scraper",
+  "title": "Ashby Jobs Scraper & API: New Jobs Feed",
+  "description": "Scrape jobs from any Ashby job board (jobs.ashbyhq.com) via the public Ashby posting API. Clean JSON with compensation ranges, remote and workplace type, and a feed of new, updated and closed jobs.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "dockerfile": "../Dockerfile",
+  "dockerContextDir": "..",
+  "input": "./input_schema.json",
+  "readme": "./README.md",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "defaultRunOptions": {
+    "memoryMbytes": 512,
+    "timeoutSecs": 3600
+  },
+  "minMemoryMbytes": 256,
+  "environmentVariables": {
+    "ATS_DEFAULT": "ashby"
+  }
+}

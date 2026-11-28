@@ -1,0 +1,126 @@
+[
+ {
+  "changeType": "new",
+  "ats": "ashby",
+  "companyName": "Ramp",
+  "title": "Software Engineer, Security, Cloud",
+  "location": "New York, NY (HQ)",
+  "remote": true,
+  "salary": {
+   "min": 211400,
+   "max": 290600,
+   "currency": "USD",
+   "interval": "year",
+   "source": "ats"
+  },
+  "postedAt": "2026-04-07T17:12:35.753Z"
+ },
+ {
+  "changeType": "new",
+  "ats": "ashby",
+  "companyName": "Ramp",
+  "title": "Software Engineer, Android",
+  "location": "New York, NY (HQ)",
+  "remote": true,
+  "salary": {
+   "min": 189000,
+   "max": 330000,
+   "currency": "USD",
+   "interval": "year",
+   "source": "ats"
+  },
+  "postedAt": "2025-07-31T21:58:34.674Z"
+ },
+ {
+  "changeType": "updated",
+  "ats": "greenhouse",
+  "companyName": "Stripe",
+  "title": "AI Engineer",
+  "location": "Chicago",
+  "remote": null,
+  "salary": null,
+  "postedAt": "2026-10-07T15:39:36.000Z"
+ },
+ {
+  "changeType": "new",
+  "ats": "greenhouse",
+  "companyName": "Stripe",
+  "title": "Analytics Engineer",
+  "location": "New York",
+  "remote": null,
+  "salary": null,
+  "postedAt": "2026-11-24T22:35:42.000Z"
+ },
+ {
+  "changeType": "new",
+  "ats": "lever",
+  "companyName": "Palantir",
+  "title": "Backend Software Engineer - Application Development",
+  "location": "London, United Kingdom",
+  "remote": null,
+  "salary": null,
+  "postedAt": "2024-03-11T20:25:07.256Z"
+ },
+ {
+  "changeType": "closed",
+  "ats": "lever",
+  "companyName": "Palantir",
+  "title": "Backend Software Engineer - Application Development",
+  "location": "New York, NY",
+  "remote": null,
+  "salary": null,
+  "postedAt": "2024-03-11T21:04:42.166Z"
+ },
+ {
+  "changeType": "new",
+  "ats": "workday",
+  "companyName": "NVIDIA",
+  "title": "Senior Software Engineer \u2014 Parking for Autonomous Vehicles",
+  "location": "Germany, Remote",
+  "remote": true,
+  "salary": null,
+  "postedAt": "2026-11-28T00:00:00.000Z"
+ },
+ {
+  "changeType": "new",
+  "ats": "workday",
+  "companyName": "NVIDIA",
+  "title": "Senior Software Engineer \u2014 Active Safety for Autonomous Vehicles",
+  "location": "Germany, Remote",
+  "remote": true,
+  "salary": null,
+  "postedAt": "2026-11-28T00:00:00.000Z"
+ },
+ {
+  "changeType": "updated",
+  "ats": "ashby",
+  "companyName": "OpenAI",
+  "title": "Research Engineer",
+  "location": "San Francisco",
+  "remote": null,
+  "salary": {
+   "min": 250000,
+   "max": 445000,
+   "currency": "USD",
+   "interval": "year",
+   "source": "ats"
+  },
+  "postedAt": "2025-04-05T00:03:20.653Z"
+ },
+ {
+  "changeType": "new",
+  "ats": "ashby",
+  "companyName": "OpenAI",
+  "title": "Software Engineer, Scaled Abuse",
+  "location": "San Francisco",
+  "remote": null,
+  "salary": {
+   "min": 266000,
+   "max": 445000,
+   "currency": "USD",
+   "interval": "year",
+   "source": "ats"
+  },
+  "postedAt": "2026-06-08T16:15:58.343Z"
+ }
+]

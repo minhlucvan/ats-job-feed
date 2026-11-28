@@ -1,0 +1,122 @@
+{
+  "title": "Workday Jobs Scraper: Career Site Job Feed",
+  "description": "Scrape jobs from any Workday career site (myworkdayjobs.com) via its public job search endpoint. Full descriptions, requisition IDs, posting dates, and a feed of new and updated jobs. No login.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "companies": {
+      "title": "Companies / career pages",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Workday career site URLs, e.g. https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite (tenant, wdN and site name are required).",
+      "prefill": [
+        "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"
+      ]
+    },
+    "mode": {
+      "title": "Mode",
+      "type": "string",
+      "editor": "select",
+      "default": "all",
+      "enum": [
+        "all",
+        "changes"
+      ],
+      "enumTitles": [
+        "All matching jobs",
+        "Only changes since last run (new, updated, closed)"
+      ],
+      "description": "Use 'changes' on a schedule to get a feed of new, updated and closed jobs. The first run returns everything as new. State is kept per 'State key'."
+    },
+    "keywords": {
+      "title": "Title keywords",
+      "type": "array",
+      "editor": "stringList",
+      "prefill": [
+        "engineer"
+      ],
+      "description": "Keep jobs whose title contains any of these (case-insensitive). Empty = all jobs.",
+      "sectionCaption": "Filters"
+    },
+    "excludeKeywords": {
+      "title": "Exclude title keywords",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Drop jobs whose title contains any of these, e.g. intern, senior."
+    },
+    "searchDescription": {
+      "title": "Also search keywords in description",
+      "type": "boolean",
+      "default": false
+    },
+    "locations": {
+      "title": "Locations",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Keep jobs whose location contains any of these, e.g. Berlin, Germany, Remote."
+    },
+    "remoteOnly": {
+      "title": "Remote only",
+      "type": "boolean",
+      "default": false
+    },
+    "departments": {
+      "title": "Departments / teams",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Keep jobs whose department or team contains any of these (Greenhouse, Lever, Ashby)."
+    },
+    "postedWithinDays": {
+      "title": "Posted within (days)",
+      "type": "integer",
+      "minimum": 1,
+      "description": "Keep jobs first published within the last N days."
+    },
+    "descriptionFormat": {
+      "title": "Job description",
+      "type": "string",
+      "editor": "select",
+      "default": "text",
+      "enum": [
+        "text",
+        "html",
+        "both",
+        "none"
+      ],
+      "enumTitles": [
+        "Plain text",
+        "HTML",
+        "Both",
+        "None (faster, cheaper for Workday)"
+      ],
+      "sectionCaption": "Output"
+    },
+    "redactContacts": {
+      "title": "Remove emails and phone numbers from descriptions",
+      "type": "boolean",
+      "default": true,
+      "description": "Strips personal contact details (recruiter emails, phone numbers) from descriptions."
+    },
+    "includeClosed": {
+      "title": "Report closed jobs (changes mode)",
+      "type": "boolean",
+      "default": true
+    },
+    "maxJobsPerCompany": {
+      "title": "Max jobs per company",
+      "type": "integer",
+      "default": 1000,
+      "minimum": 1,
+      "maximum": 10000
+    },
+    "stateKey": {
+      "title": "State key",
+      "type": "string",
+      "default": "default",
+      "description": "Name for the saved job state used by 'changes' mode. Use different keys for different feeds."
+    }
+  },
+  "required": [
+    "companies"
+  ]
+}

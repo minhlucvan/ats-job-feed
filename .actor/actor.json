@@ -1,0 +1,20 @@
+{
+  "actorSpecification": 1,
+  "name": "career-page-job-scraper",
+  "title": "Career Page Job Scraper: Greenhouse, Lever, Ashby, Workday",
+  "description": "Job board scraper for company career pages on Greenhouse, Lever, Ashby and Workday. One clean schema, salary when published, and a change feed of new, updated and closed jobs. Public job board APIs only, no login.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "dockerfile": "../Dockerfile",
+  "dockerContextDir": "..",
+  "input": "./input_schema.json",
+  "readme": "./README.md",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "defaultRunOptions": {
+    "memoryMbytes": 512,
+    "timeoutSecs": 3600
+  },
+  "minMemoryMbytes": 256
+}
