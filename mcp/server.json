@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.minhlucvan/ats-job-feed",
+  "title": "ATS Job Feed: Greenhouse, Lever, Ashby & Workday jobs",
+  "description": "Jobs from Greenhouse, Lever, Ashby and Workday career pages, plus a new/updated/closed job feed.",
+  "repository": {
+    "url": "https://github.com/minhlucvan/ats-job-feed",
+    "source": "github",
+    "subfolder": "mcp"
+  },
+  "websiteUrl": "https://github.com/minhlucvan/ats-job-feed/tree/main/mcp",
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@minhlucvan/ats-job-feed-mcp",
+      "version": "0.1.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

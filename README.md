@@ -91,3 +91,6 @@ The first run returns every matching job as `new`. Jobs that a cap or your spend
 I build job and data pipelines, AI agents and n8n automations: other ATS, enrichment, dedupe into your database, LLM classification of roles. Open an issue on this actor or contact me through Apify.
 
 Keywords: job board scraper, career page scraper, ATS job scraper, company jobs API, job scraper API, job postings API, new jobs feed, job board aggregator, job scraper n8n, job scraper MCP.
+
+## Use it as an MCP server
+The same engine ships as an MCP server for Claude, Cursor and other MCP clients: `npx -y @minhlucvan/ats-job-feed-mcp`. Tools: `search_company_jobs`, `get_new_jobs`, `detect_ats`. Setup: [mcp/README.md](mcp/README.md).

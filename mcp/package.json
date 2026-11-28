@@ -1,0 +1,19 @@
+{
+  "name": "@minhlucvan/ats-job-feed-mcp",
+  "version": "0.1.0",
+  "description": "MCP server: jobs from Greenhouse, Lever, Ashby and Workday career pages in one schema, plus a new/updated/closed job feed. No API key needed.",
+  "type": "module",
+  "bin": { "ats-job-feed-mcp": "server.js" },
+  "main": "server.js",
+  "files": ["server.js", "lib", "README.md"],
+  "mcpName": "io.github.minhlucvan/ats-job-feed",
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "jobs", "job-scraper", "greenhouse", "lever", "ashby", "workday", "ats"],
+  "repository": { "type": "git", "url": "git+https://github.com/minhlucvan/ats-job-feed.git", "directory": "mcp" },
+  "homepage": "https://github.com/minhlucvan/ats-job-feed/tree/main/mcp",
+  "license": "Apache-2.0",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  }
+}
