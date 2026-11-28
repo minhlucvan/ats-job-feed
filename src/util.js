@@ -46,8 +46,20 @@ export async function fetchJson(url, { method = 'GET', body, retries = 4, timeou
     let lastErr;
     for (let attempt = 0; attempt <= retries; attempt++) {
         try {
-            const res = await request(url, { method, body, timeoutMs });
-            if (res.status >= 200 && res.status < 300) return JSON.parse(res.text);
+            let res = await request(url, { method, body, timeoutMs });
+            let target = url;
+            for (let hops = 0; hops < 5 && [301, 302, 303, 307, 308].includes(res.status) && res.headers.location; hops++) {
+                target = new URL(res.headers.location, target).toString();
+                const keep = res.status === 307 || res.status === 308;
+                res = await request(target, { method: keep ? method : 'GET', body: keep ? body : undefined, timeoutMs });
+            }
+            if (res.status >= 200 && res.status < 300) {
+                try {
+                    return JSON.parse(res.text);
+                } catch {
+                    throw new HttpError(422, `${target} (response is not JSON)`);
+                }
+            }
             if (res.status >= 400 && res.status < 500 && res.status !== 429) {
                 throw new HttpError(res.status, url);
             }
